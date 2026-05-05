@@ -1,0 +1,48 @@
+{
+  "name": "insighta-cli",
+  "version": "1.0.0",
+  "description": "A cli tool for insighta labs api",
+  "homepage": "https://github.com/chisomchris/insighta-cli#readme",
+  "bugs": {
+    "url": "https://github.com/chisomchris/insighta-cli/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chisomchris/insighta-cli.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc",
+    "dev": "tsc -w",
+    "start": "node dist/index.js"
+  },
+  "dependencies": {
+    "axios": "^1.15.2",
+    "chalk": "^5.6.2",
+    "cli-table3": "^0.6.5",
+    "commander": "^14.0.3",
+    "conf": "^15.1.0",
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "open": "^11.0.0",
+    "ora": "^9.4.0",
+    "pkce-challenge": "^6.0.0"
+  },
+  "bin": {
+    "insighta": "./dist/index.js"
+  },
+  "devDependencies": {
+    "@types/axios": "^0.9.36",
+    "@types/commander": "^2.12.0",
+    "@types/express": "^5.0.6",
+    "@types/node": "^25.6.0",
+    "@types/open": "^6.1.0",
+    "@types/ora": "^3.1.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.3"
+  }
+}
